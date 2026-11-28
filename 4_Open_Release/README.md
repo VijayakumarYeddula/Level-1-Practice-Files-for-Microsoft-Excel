@@ -1,4 +1,4 @@
-# Everyone 0: Microsoft Excel for Absolute Beginners - practice files
+# Level 1: Microsoft Excel for Absolute Beginners - practice files
 
 Practice files for a free course in Excel for absolute beginners.
 Fictional shop Engxtech and a household budget. Synthetic data, for learning only. No certificate.
@@ -43,7 +43,7 @@ LICENSE-CODE.md has the MIT text. The same text is in LICENSE-MIT, at the top of
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: Vijayakumar Yeddula | Engineering & Career Skills.
 
 Example credit line (copy it and change it to fit your use):
-"Everyone 0: Microsoft Excel for Absolute Beginners" practice files by Vijayakumar Yeddula | Engineering & Career Skills, https://github.com/VijayakumarYeddula/everyone-0-microsoft-excel-practice-files. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+"Level 1: Microsoft Excel for Absolute Beginners" practice files by Vijayakumar Yeddula | Engineering & Career Skills, https://github.com/VijayakumarYeddula/level-1-practice-files-for-microsoft-excel. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 If you changed the files, say so after the credit line, for example: "Changes: I added a sheet."
 
 Microsoft and Excel are trademarks of the Microsoft group of companies. This is an independent course, not affiliated with any company.

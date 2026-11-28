@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these files, please cite them as below."
-title: "Everyone 0: Microsoft Excel for Absolute Beginners - practice files"
+title: "Level 1: Microsoft Excel for Absolute Beginners - practice files"
 type: dataset
 authors:
   - name: "Vijayakumar Yeddula | Engineering & Career Skills"
@@ -8,7 +8,7 @@ authors:
 license:
   - CC-BY-4.0
   - MIT
-repository-code: "https://github.com/VijayakumarYeddula/everyone-0-microsoft-excel-practice-files"
+repository-code: "https://github.com/VijayakumarYeddula/level-1-practice-files-for-microsoft-excel"
 keywords:
   - Microsoft Excel
   - Absolute beginner

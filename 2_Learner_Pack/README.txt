@@ -1,5 +1,5 @@
-Everyone 0: Microsoft Excel for Absolute Beginners - learner pack
-=================================================================
+Level 1: Microsoft Excel for Absolute Beginners - learner pack
+==============================================================
 
 A free course in Excel for absolute beginners. No certificate.
 Fictional shop Engxtech and a household budget. Synthetic data, for learning only.
@@ -10,7 +10,7 @@ Every function in this course works in Excel 2016 and later and in Excel for the
 Codes used here: USD = US dollars. CSV = comma-separated values (plain text data files).
 PDF = Portable Document Format (a file that looks the same on every computer).
 ISO date = a date written year-month-day, for example 2026-10-26 (the international standard ISO 8601).
-Next course: Everyone 1: Microsoft Excel Basics.
+Next course: Level 2: Microsoft Excel Formulas, XLOOKUP, Pivot Tables and a Dashboard.
 
 Get the files ready
 -------------------
@@ -45,7 +45,7 @@ Folders and files
      The last task of each section is On your own: no formula and no steps are given.
      The sheet Answers has all answers.
 2_Learner_Pack/Everyone0_Ready_for_Basics_Checklist.pdf (and .xlsx)
-     29 "I can..." lines. Tick them before Everyone 1: Microsoft Excel Basics.
+     29 "I can..." lines. Tick them before Level 2: Microsoft Excel Formulas, XLOOKUP, Pivot Tables and a Dashboard.
      The sheet Quiz has 10 mixed tasks with check cells. The answers are in the .xlsx file only.
 2_Learner_Pack/Everyone0_Shortcuts_and_Words.pdf (and .xlsx)
      The 16 shortcuts of the course with Windows, Mac and web keys, and a glossary of words and codes.

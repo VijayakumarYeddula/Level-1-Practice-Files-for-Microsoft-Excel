@@ -1,7 +1,8 @@
-# Everyone 0: Microsoft Excel for Absolute Beginners: free practice files
+# Level 1: Microsoft Excel for Absolute Beginners: free practice files
 
-Practice files for the free video course **Everyone 0: Microsoft Excel for Absolute Beginners**.
+Practice files for the free video course **Level 1: Microsoft Excel for Absolute Beginners**.
 A fictional shop (Engxtech) and a household budget. Synthetic data, for learning only. No certificate.
+The file names and the files in `3_Excel_Files` still show the earlier course name, "Everyone 0", as in the videos.
 
 **Video playlist:** the link is added here when the videos are published.
 
@@ -62,7 +63,7 @@ The finished file of one section is the start file of the next section.
 - Watch the section video, then open the start file and do the same steps.
 - Compare your work with the finished file.
 - Open the exercise file: type your answer in column C (**Your answer**). Column D (**Check**) says *Correct*, or *Not yet* with a short hint. The sheet **Answers** has all answers.
-- Before the next course (Everyone 1: Microsoft Excel Basics), tick the lines in `2_Learner_Pack/Everyone0_Ready_for_Basics_Checklist.pdf`.
+- Before the next course (Level 2: Microsoft Excel Formulas, XLOOKUP, Pivot Tables and a Dashboard), tick the lines in `2_Learner_Pack/Everyone0_Ready_for_Basics_Checklist.pdf`.
 
 ## Notes on the data
 - Engxtech is a fictional shop. All names, prices and numbers are synthetic data, made up by a seeded script (`4_Open_Release/source/gen_everyone0.py`).
@@ -76,7 +77,7 @@ The finished file of one section is the start file of the next section.
 
 Example credit line (copy it and change it to fit your use):
 
-> "Everyone 0: Microsoft Excel for Absolute Beginners" practice files by Vijayakumar Yeddula | Engineering & Career Skills, https://github.com/VijayakumarYeddula/everyone-0-microsoft-excel-practice-files. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+> "Level 1: Microsoft Excel for Absolute Beginners" practice files by Vijayakumar Yeddula | Engineering & Career Skills, https://github.com/VijayakumarYeddula/level-1-practice-files-for-microsoft-excel. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 If you changed the files, say so after the credit line, for example: "Changes: I added a sheet."
 - Copyright (c) 2026 Vijayakumar Yeddula. The credit line above adds the channel name.

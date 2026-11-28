@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Vijayakumar Yeddula
-"""Shared helpers for the builders of "Everyone 0: Microsoft Excel for Absolute Beginners".
+"""Shared helpers for the builders of "Level 1: Microsoft Excel for Absolute Beginners".
 
 Numbers come only from Facts_Everyone0.md; section titles and objectives come only from curriculum.json
 (release copy of the course register, at the top of 4_Open_Release). Data rows come from the CSV files in 1_Learner_Data.
@@ -25,6 +25,10 @@ FICTION = "Fictional shop Engxtech and a household budget. Synthetic data, for l
 WEB = ("Most steps also work in Excel for the web. Steps marked Desktop Excel or Keyboard (Windows) are for desktop Excel. "
        "The task then gives another way.")
 FIXED_TIME = datetime.datetime(2026, 11, 21, 9, 0, 0)
+# The files in 3_Excel_Files appear in the recorded videos. They keep the course name the videos show (the course was
+# renamed on 2026-11-28), so they still match the videos. Only build_everyone0.py uses these two names.
+RECORDED_COURSE = "Everyone 0: Microsoft Excel for Absolute Beginners"
+RECORDED_NEXT_COURSE = "Everyone 1: Microsoft Excel Basics"
 
 # House style (S04 style guide): default theme font, two accent colours, units in every number header
 BOLD = Font(name="Calibri", scheme="minor", bold=True)
@@ -119,10 +123,10 @@ def budget_rows():
     return [[r["Category"], float(r["Budget (USD)"]), float(r["Actual (USD)"])] for r in read_csv("Everyone0_budget.csv")]
 
 
-def props(wb, title):
+def props(wb, title, subject=None):
     p = wb.properties
     p.creator = AUTHOR; p.lastModifiedBy = AUTHOR
-    p.title = title; p.subject = course()
+    p.title = title; p.subject = subject or course()
     p.description = FICTION; p.keywords = None
     p.created = FIXED_TIME; p.modified = FIXED_TIME
 
@@ -227,7 +231,7 @@ def _figures(node, out):
     return out
 
 
-def soffice_pdf(xlsx, dst, title, figure_alt=None):
+def soffice_pdf(xlsx, dst, title, figure_alt=None, subject=None):
     """Convert one xlsx to a tagged PDF with LibreOffice (real text, structure tree, language en) and set the title and author."""
     tmp = tempfile.mkdtemp()
     prof = pathlib.Path(tmp, "profile").as_uri()
@@ -252,7 +256,7 @@ def soffice_pdf(xlsx, dst, title, figure_alt=None):
     if "/Metadata" in root:
         del root["/Metadata"]
     w.metadata = None
-    w.add_metadata({"/Author": AUTHOR, "/Creator": AUTHOR, "/Producer": AUTHOR, "/Title": title, "/Subject": course()})
+    w.add_metadata({"/Author": AUTHOR, "/Creator": AUTHOR, "/Producer": AUTHOR, "/Title": title, "/Subject": subject or course()})
     with open(dst, "wb") as fh:
         w.write(fh)
     shutil.rmtree(tmp, ignore_errors=True)

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Vijayakumar Yeddula
-"""Seeded practice data for "Everyone 0: Microsoft Excel for Absolute Beginners".
+"""Seeded practice data for "Level 1: Microsoft Excel for Absolute Beginners".
 
 Fictional shop Engxtech (stock list, a 5-day sales log with a small daily plan) and a household budget.
 Synthetic data, for learning only. No people: suppliers are Supplier A to Supplier D.

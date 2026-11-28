@@ -1,7 +1,7 @@
 {
-  "course": "Everyone 0: Microsoft Excel for Absolute Beginners",
+  "course": "Level 1: Microsoft Excel for Absolute Beginners",
   "file_prefix": "Everyone0_",
-  "next_course": "Everyone 1: Microsoft Excel Basics",
+  "next_course": "Level 2: Microsoft Excel Formulas, XLOOKUP, Pivot Tables and a Dashboard",
   "sections": [
     {
       "id": "S01",

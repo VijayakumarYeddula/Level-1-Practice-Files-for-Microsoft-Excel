@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Vijayakumar Yeddula
-"""Build the learner pack of "Everyone 0: Microsoft Excel for Absolute Beginners" in <course>/2_Learner_Pack:
+"""Build the learner pack of "Level 1: Microsoft Excel for Absolute Beginners" in <course>/2_Learner_Pack:
   sections/Everyone0_S02_exercises.xlsx ... Everyone0_S11_exercises.xlsx (tasks, answer cells in column C, check cells, answers)
   Everyone0_Ready_for_Basics_Checklist.xlsx (the "I can..." lines come from the objectives in curriculum.json, plus a 10-task
   quiz with check cells) and .pdf (checklist and quiz, no answers)
@@ -466,7 +466,7 @@ def build_exercise(sid, tasks):
         ws[f"A{r + 2}"] = "Press Ctrl+Z (Mac: Cmd+Z) to get it back."
     protect(ws)
     answers_sheet(wb.create_sheet("Answers"), tasks)
-    props(wb, f"Everyone 0 - exercises for section {int(sid[1:])}")
+    props(wb, f"Level 1 - exercises for section {int(sid[1:])}")
     p = os.path.join(PACK, "sections", f"{prefix()}{sid}_exercises.xlsx"); save(wb, p)
     return p
 
@@ -490,7 +490,7 @@ def checklist_lines():
 
 def build_checklist():
     wb = Workbook(); ws = wb.active; ws.title = "Ready for Basics"
-    ws["A1"] = f"Ready for the next course? {course()}"; ws["A1"].font = TITLE
+    ws["A1"] = f"Ready for the next course? {next_course()}"; ws["A1"].font = TITLE
     ws["A2"] = "Tick each line you can do. If you cannot do a line yet, watch that section again. Then do the sheet Quiz."
     for col, t in zip("ABCD", ("Number", "I can...", "Section", "Done (type x)")):
         ws[f"{col}4"] = t
@@ -521,7 +521,7 @@ def build_checklist():
     protect(qz)
     page_fit(qz, "D", 6 + len(tasks)); pdf_footer(qz)
     answers_sheet(wb.create_sheet("Quiz answers"), tasks)
-    props(wb, "Everyone 0 - Ready for Basics checklist and quiz")
+    props(wb, "Level 1 - Ready for Basics checklist and quiz")
     p = os.path.join(PACK, f"{prefix()}Ready_for_Basics_Checklist.xlsx"); save(wb, p)
     return p
 
@@ -618,7 +618,7 @@ def build_shortcuts():
     wd[f"A{r}"] = FICTION
     wd[f"A{r + 1}"] = CC
     widths(wd, {"A": 22, "B": 80}); page_fit(wd, "B", r + 1); pdf_footer(wd)
-    props(wb, "Everyone 0 - shortcuts and glossary")
+    props(wb, "Level 1 - shortcuts and glossary")
     p = os.path.join(PACK, f"{prefix()}Shortcuts_and_Words.xlsx"); save(wb, p)
     return p
 
@@ -711,13 +711,13 @@ You may share and change these files, also for other uses, if you give credit.
 """
 
 
-REPO = "https://github.com/VijayakumarYeddula/everyone-0-microsoft-excel-practice-files"
+REPO = "https://github.com/VijayakumarYeddula/level-1-practice-files-for-microsoft-excel"
 CREDIT_EXAMPLE = (f"\"{course()}\" practice files by Vijayakumar Yeddula | Engineering & Career Skills, {REPO}. "
                   "Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).")
 
 
 def release_readme_text():
-    return f"""# Everyone 0: Microsoft Excel for Absolute Beginners - practice files
+    return f"""# {course()} - practice files
 
 Practice files for a free course in Excel for absolute beginners.
 Fictional shop Engxtech and a household budget. Synthetic data, for learning only. No certificate.
@@ -794,8 +794,8 @@ Next course: {cur['next_course']}.
 """
 
 
-PDF_TITLES = {f"{prefix()}Ready_for_Basics_Checklist.xlsx": "Everyone 0 - Ready for Basics checklist",
-              f"{prefix()}Shortcuts_and_Words.xlsx": "Everyone 0 - Shortcuts and words"}
+PDF_TITLES = {f"{prefix()}Ready_for_Basics_Checklist.xlsx": "Level 1 - Ready for Basics checklist",
+              f"{prefix()}Shortcuts_and_Words.xlsx": "Level 1 - Shortcuts and words"}
 
 
 def pdf_copy(xlsx):

@@ -1,12 +1,14 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Vijayakumar Yeddula
-"""Build the Excel files of "Everyone 0: Microsoft Excel for Absolute Beginners".
+"""Build the Excel files of "Level 1: Microsoft Excel for Absolute Beginners".
 
 Writes to <course>/3_Excel_Files:
   sections/Everyone0_S03_start.xlsx ... Everyone0_S11_finished.xlsx (the finished file of a section = start file of the next)
   sections/Everyone0_S11_budget_one_page.pdf (what the learner gets after "save as PDF" in S11)
   Everyone0_start.xlsx (= start of S03) and Everyone0_finished.xlsx (= end of S11)
 Numbers: Facts_Everyone0.md. Titles and objectives: curriculum.json (release copy, no durations). Data rows: 1_Learner_Data.
+These files appear in the videos, so their README sheets and file properties keep the course name the videos show
+(RECORDED_COURSE and RECORDED_NEXT_COURSE in common_everyone0.py).
 Usage: python3 build_everyone0.py
 """
 import datetime, os, tempfile
@@ -16,8 +18,8 @@ from openpyxl.formatting.rule import CellIsRule, DataBarRule
 from openpyxl.styles import Alignment, Font
 from common_everyone0 import (ACCENT1, BOLD, BOX, CC, VERSIONS, CF_BAR, CF_RED_FILL, CF_RED_FONT, FICTION, HDR_ALIGN, HDR_FILL, HDR_FONT,
                               SUM_FILL, TITLE, WEB, WRAP, XL, BUDGET_HDR, INCOME_LABEL, LEFT_LABEL, PLAN_HDR, SALES_HDR, STOCK_HDR,
-                              budget_rows, course, income,
-                              head_row, next_course, pdf_footer, prefix, props, read_facts, save, sales_days, section, soffice_pdf, stock_rows, widths)
+                              RECORDED_COURSE, RECORDED_NEXT_COURSE, budget_rows, income,
+                              head_row, pdf_footer, prefix, props, read_facts, save, sales_days, section, soffice_pdf, stock_rows, widths)
 
 F = read_facts()
 DAYS = sales_days(F)
@@ -53,7 +55,7 @@ def state_text(k):
 
 def readme(rd, k):
     rd.title = "README"
-    rd["A1"] = f"{course()}: {state_text(k)[0].lower() + state_text(k)[1:]}"; rd["A1"].font = TITLE
+    rd["A1"] = f"{RECORDED_COURSE}: {state_text(k)[0].lower() + state_text(k)[1:]}"; rd["A1"].font = TITLE
     rd["A2"] = FICTION
     r = 4
     if k < LAST:
@@ -63,7 +65,7 @@ def readme(rd, k):
         for o in s["objectives"]:
             rd[f"A{r}"] = o; rd[f"A{r}"].alignment = Alignment(indent=1); r += 1
     else:
-        rd[f"A{r}"] = f"Well done. Next course: {next_course()}."; rd[f"A{r}"].font = BOLD; r += 1
+        rd[f"A{r}"] = f"Well done. Next course: {RECORDED_NEXT_COURSE}."; rd[f"A{r}"].font = BOLD; r += 1
     r += 1
     rd[f"A{r}"] = "Sheets: Stock (the shop stock list), Sales log (" + f"{N_DAYS} days of sales), Plan (the planned numbers)" + \
         (", Budget (household budget)" if k >= 9 else "") + (", Style guide" if k >= 4 else "") + (", Error examples" if k >= 5 else "") + "."
@@ -308,7 +310,7 @@ def build_state(k, title=None):
         style_guide(wb.create_sheet("Style guide"))
     if k >= 5:
         error_examples(wb.create_sheet("Error examples"))
-    props(wb, title or ("Section file - " + state_text(k)))
+    props(wb, title or ("Section file - " + state_text(k)), RECORDED_COURSE)   # see RECORDED_COURSE in common_everyone0.py
     return wb
 
 
@@ -320,7 +322,7 @@ def budget_pdf(dst):
     pdf_footer(wb["Budget"])
     tmp = os.path.join(tempfile.mkdtemp(), prefix() + "S11_budget_one_page.xlsx")
     save(wb, tmp, ALT)
-    return soffice_pdf(tmp, dst, "Household budget on one page", [ALT["Budget and actual by category"]])
+    return soffice_pdf(tmp, dst, "Household budget on one page", [ALT["Budget and actual by category"]], RECORDED_COURSE)
 
 
 def main():
@@ -329,9 +331,9 @@ def main():
     for s in range(FIRST, LAST + 1):
         for k, tag in ((s - 1, "start"), (s, "finished")):
             p = os.path.join(sec, f"{prefix()}S{s:02d}_{tag}.xlsx")
-            save(build_state(k, f"{course()}: section {s} {tag} file"), p, ALT); made.append(p)
-    p = os.path.join(XL, prefix() + "start.xlsx"); save(build_state(FIRST - 1, f"{course()}: course start file"), p, ALT); made.append(p)
-    p = os.path.join(XL, prefix() + "finished.xlsx"); save(build_state(LAST, f"{course()}: course finished file"), p, ALT); made.append(p)
+            save(build_state(k, f"{RECORDED_COURSE}: section {s} {tag} file"), p, ALT); made.append(p)
+    p = os.path.join(XL, prefix() + "start.xlsx"); save(build_state(FIRST - 1, f"{RECORDED_COURSE}: course start file"), p, ALT); made.append(p)
+    p = os.path.join(XL, prefix() + "finished.xlsx"); save(build_state(LAST, f"{RECORDED_COURSE}: course finished file"), p, ALT); made.append(p)
     made.append(budget_pdf(os.path.join(sec, prefix() + "S11_budget_one_page.pdf")))
     print(f"PASS built {len(made)} Excel and PDF files")
 

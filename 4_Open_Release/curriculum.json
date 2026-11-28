@@ -1,0 +1,124 @@
+{
+  "course": "Everyone 0: Microsoft Excel for Absolute Beginners",
+  "file_prefix": "Everyone0_",
+  "next_course": "Everyone 1: Microsoft Excel Basics",
+  "sections": [
+    {
+      "id": "S01",
+      "title": "Welcome and how to get Excel (desktop or web)",
+      "objectives": [
+        "You can open Excel on your computer or in Excel for the web.",
+        "You can start a new blank workbook and close it."
+      ],
+      "files": "",
+      "exercises": false
+    },
+    {
+      "id": "S02",
+      "title": "The Excel screen, the practice files and saving",
+      "objectives": [
+        "You can download the practice files and unzip them into a folder on your computer.",
+        "You can open a workbook from that folder, save it and find it again.",
+        "You can find a cell by its address, for example B4, and move between sheets."
+      ],
+      "files": "look",
+      "exercises": true
+    },
+    {
+      "id": "S03",
+      "title": "Typing and editing data (type the sales log)",
+      "objectives": [
+        "You can type and edit text, numbers and dates, and undo a mistake.",
+        "You can fill a date series with the fill handle.",
+        "You can select a range, insert and delete rows and columns, and add and rename a sheet.",
+        "You can copy, cut and paste cells."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S04",
+      "title": "Make your sheet look good",
+      "objectives": [
+        "You can change column width, use bold and set number and date formats.",
+        "You can make a sheet clean and readable with a style guide.",
+        "You can freeze the top row and copy a look with Format Painter."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S05",
+      "title": "First formulas, error messages and Paste Values",
+      "objectives": [
+        "You can write a formula with = and cell addresses, and copy it down.",
+        "You can read and fix the error messages (#DIV/0!, #NAME?, #VALUE!, #REF!).",
+        "You can see that #### is not an error: the column is too narrow.",
+        "You can paste only the values of formulas with Paste Special (Paste Values)."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S06",
+      "title": "SUM, AVERAGE, MIN, MAX, COUNT, COUNTA and AutoSum",
+      "objectives": [
+        "You can use SUM, AVERAGE, MIN, MAX, COUNT and the AutoSum button.",
+        "You can count text cells with COUNTA and see why COUNT counts only numbers.",
+        "You can work out a percent, for example sold as a percent of planned."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S07",
+      "title": "Line value, line weight and grams to kilograms",
+      "objectives": [
+        "You can work out line value and line weight (g) with a formula on each row.",
+        "You can turn grams into kilograms and add a total."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S08",
+      "title": "Sort, filter and highlight",
+      "objectives": [
+        "You can sort and filter a list, and clear the filter.",
+        "You can add a simple conditional formatting rule and data bars."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S09",
+      "title": "First column chart with alt text (items sold per day)",
+      "objectives": [
+        "You can make a column chart with a chart title and axis titles.",
+        "You can add alt text that says what the chart shows."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S10",
+      "title": "Mini project: a household budget",
+      "objectives": [
+        "You can build a small budget with totals, Remaining (USD), percent used and a chart.",
+        "You can work out Left to save (USD): income minus total actual."
+      ],
+      "files": "section",
+      "exercises": true
+    },
+    {
+      "id": "S11",
+      "title": "Print one page and save as PDF",
+      "objectives": [
+        "You can print one sheet on one page in landscape.",
+        "You can save a sheet as a PDF file."
+      ],
+      "files": "section",
+      "exercises": true
+    }
+  ]
+}

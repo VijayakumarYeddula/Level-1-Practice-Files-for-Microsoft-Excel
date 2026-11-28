@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "Everyone 0: Microsoft Excel for Absolute Beginners - practice files"
+type: dataset
+authors:
+  - name: "Vijayakumar Yeddula | Engineering & Career Skills"
+# The course files are CC BY 4.0. The Python scripts in 4_Open_Release/source are MIT.
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/VijayakumarYeddula/everyone-0-microsoft-excel-practice-files"
+keywords:
+  - Microsoft Excel
+  - Absolute beginner
+  - Synthetic data
+  - Free course
+version: "1.0.0"
+date-released: "2026-11-28"
